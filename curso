@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renda Online do Zero</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#0d1117;
+color:white;
+}
+
+header{
+padding:120px 10%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+}
+
+header h1{
+font-size:55px;
+line-height:65px;
+}
+
+header span{
+color:#00ff9d;
+}
+
+header p{
+margin:25px 0;
+font-size:20px;
+opacity:.8;
+}
+
+button{
+background:#00ff9d;
+color:black;
+padding:18px 40px;
+border:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.hero img{
+width:420px;
+}
+
+section{
+padding:90px 10%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:#161b22;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00ff9d;
+}
+
+.price{
+text-align:center;
+margin-top:60px;
+}
+
+.price h2{
+font-size:55px;
+color:#00ff9d;
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.6;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div>
+
+<h1>Ganhe dinheiro pela internet <span>mesmo começando do zero.</span></h1>
+
+<p>
+Aprenda as estratégias utilizadas por milhares de pessoas para criar uma renda online usando apenas celular e internet.
+</p>
+
+<button>QUERO COMEÇAR AGORA</button>
+
+</div>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="">
+</div>
+
+</header>
+
+<section>
+
+<h2>O que você vai aprender</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Marketing Digital</h3>
+<p>Como vender produtos todos os dias.</p>
+</div>
+
+<div class="card">
+<h3>ChatGPT</h3>
+<p>Use Inteligência Artificial para trabalhar mais rápido.</p>
+</div>
+
+<div class="card">
+<h3>Canva</h3>
+<p>Crie artes profissionais em poucos minutos.</p>
+</div>
+
+<div class="card">
+<h3>Instagram</h3>
+<p>Transforme seguidores em clientes.</p>
+</div>
+
+<div class="card">
+<h3>TikTok</h3>
+<p>Aprenda a viralizar vídeos.</p>
+</div>
+
+<div class="card">
+<h3>Primeiras Vendas</h3>
+<p>Método prático para conseguir clientes.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="price">
+
+<h3>Oferta Especial</h3>
+
+<h2>R$97,00</h2>
+
+<p>Acesso vitalício + Atualizações + Bônus Exclusivos</p>
+
+<br>
+
+<button>COMPRAR AGORA</button>
+
+</section>
+
+<footer>
+
+© 2026 Renda Online do Zero - Todos os direitos reservados.
+
+</footer>
+
+</body>
+</html>
